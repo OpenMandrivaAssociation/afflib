@@ -16,6 +16,9 @@ Group:		System/Libraries
 License:	BSD
 URL:		https://github.com/sshock/AFFLIBv3
 Source0:	https://github.com/sshock/AFFLIBv3/archive/v%{version}/%{name}-%{version}.tar.gz
+# -L/usr/lib pulls in the 32-bit libc.so linker script and every
+# AC_CHECK_LIB test fails. /usr and /usr/local are already on the default path.
+Patch0:		afflib-3.7.23-no-usr-libdir.patch
 BuildRequires:	autoconf
 BuildRequires:	automake
 BuildRequires:	libtool-base
