@@ -10,8 +10,8 @@
 
 Summary:	A set of programs for creating and manipulating AFF files
 Name:		afflib
-Version:	3.7.22
-Release:	4
+Version:	3.7.23
+Release:	1
 Group:		System/Libraries
 License:	BSD
 URL:		https://github.com/sshock/AFFLIBv3
