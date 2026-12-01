@@ -16,7 +16,6 @@ Group:		System/Libraries
 License:	BSD
 URL:		https://github.com/sshock/AFFLIBv3
 Source0:	https://github.com/sshock/AFFLIBv3/archive/v%{version}/%{name}-%{version}.tar.gz
-Patch0:		afflib-3.7.19-no-Lusrlib.patch
 BuildRequires:	autoconf
 BuildRequires:	automake
 BuildRequires:	libtool-base
